@@ -1,17 +1,34 @@
-- 👋 Hi, I’m Erick Baltazar, I like videogames, technology, electronic music, web design and 3D design. 
-- :facepunch:  I’m self-taught, I like to find solutions, challenges, collaborate with people interested in the field.
-- 👀 I’m interested in learning about new technologies. You can see my projects here on my profile.
-- 🌱 I’m currently learning...
-- :snake: Python 
-- :earth_americas: JS
-- :bookmark_tabs: HTML5
-- :art: CSS3
-- :iphone: KOTLIN
-- 💞️ I’m looking for collaborate on projects..
-- :art:  My Codepen Projects... https://codepen.io/skullfac3
-- 📫 How to reach me ...
-- Instagram... erick_guz
-- Facebook... https://www.facebook.com/Herichx
+👋 ¡Hola! Soy Erick Baltazar
+Soy un desarrollador autodidacta con una gran pasión por la tecnología, el diseño web y 3D. Me encanta enfrentar desafíos, encontrar soluciones creativas y colaborar en proyectos que me permitan aprender y crecer.
+
+🌱 Mis Habilidades y Conocimientos
+Actualmente, mis proyectos se centran en:
+
+🐍 Python
+
+🌐 JavaScript
+
+💻 C#
+
+⚙️ .NET
+
+🗄️ SQL y Entity Framework
+
+🎨 HTML5 y CSS3
+
+🚀 Proyectos y Colaboraciones
+Me interesa colaborar en proyectos innovadores y siempre estoy abierto a aprender nuevas tecnologías. Puedes explorar mi trabajo en:
+
+GitHub: Todos mis proyectos están disponibles aquí en mi perfil.
+
+Codepen: https://codepen.io/skullfac3
+
+🤝 Conecta Conmigo
+Si quieres contactarme para colaborar o simplemente para hablar de tecnología, puedes encontrarme en:
+
+Instagram: erick_guz
+
+Facebook: https://www.facebook.com/Herichx
 
 <!---
 Skullfac3/Skullfac3 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
