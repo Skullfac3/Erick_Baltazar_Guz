@@ -1,0 +1,26 @@
+// Importar fuentes de Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&display=swap');
+
+// Paleta de Colores
+$primary-color: #0A2342;
+$secondary-color: #D4AF37;
+$light-gray: #F5F5F5;
+$dark-gray: #333333;
+$white: #FFFFFF;
+
+// Tipografía
+$font-headings: 'Montserrat', sans-serif;
+$font-body: 'Lato', sans-serif;
+
+// Estilos base
+body {
+  margin: 0;
+  font-family: $font-body;
+  color: $dark-gray;
+  background-color: $white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-headings;
+  color: $primary-color;
+}
